@@ -1,0 +1,7 @@
+# Build output (build.ps1)
+out/
+*.obj
+*.lib
+*.exp
+*.pdb
+*.dll
